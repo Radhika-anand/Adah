@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		B2DE0DE52DA8D26F00BC28BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B2DE0DCC2DA8D26E00BC28BD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B2DE0DD32DA8D26E00BC28BD;
+			remoteInfo = Adah;
+		};
+		B2DE0DEF2DA8D26F00BC28BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B2DE0DCC2DA8D26E00BC28BD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B2DE0DD32DA8D26E00BC28BD;
+			remoteInfo = Adah;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B2DE0DD42DA8D26E00BC28BD /* Adah.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Adah.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B2DE0DE42DA8D26F00BC28BD /* AdahTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AdahTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B2DE0DEE2DA8D26F00BC28BD /* AdahUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AdahUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B2DE0DD62DA8D26E00BC28BD /* Adah */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Adah;
+			sourceTree = "<group>";
+		};
+		B2DE0DE72DA8D26F00BC28BD /* AdahTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AdahTests;
+			sourceTree = "<group>";
+		};
+		B2DE0DF12DA8D26F00BC28BD /* AdahUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AdahUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B2DE0DD12DA8D26E00BC28BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2DE0DE12DA8D26F00BC28BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2DE0DEB2DA8D26F00BC28BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B2DE0DCB2DA8D26E00BC28BD = {
+			isa = PBXGroup;
+			children = (
+				B2DE0DD62DA8D26E00BC28BD /* Adah */,
+				B2DE0DE72DA8D26F00BC28BD /* AdahTests */,
+				B2DE0DF12DA8D26F00BC28BD /* AdahUITests */,
+				B2DE0DD52DA8D26E00BC28BD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B2DE0DD52DA8D26E00BC28BD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B2DE0DD42DA8D26E00BC28BD /* Adah.app */,
+				B2DE0DE42DA8D26F00BC28BD /* AdahTests.xctest */,
+				B2DE0DEE2DA8D26F00BC28BD /* AdahUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B2DE0DD32DA8D26E00BC28BD /* Adah */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B2DE0DF82DA8D26F00BC28BD /* Build configuration list for PBXNativeTarget "Adah" */;
+			buildPhases = (
+				B2DE0DD02DA8D26E00BC28BD /* Sources */,
+				B2DE0DD12DA8D26E00BC28BD /* Frameworks */,
+				B2DE0DD22DA8D26E00BC28BD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B2DE0DD62DA8D26E00BC28BD /* Adah */,
+			);
+			name = Adah;
+			packageProductDependencies = (
+			);
+			productName = Adah;
+			productReference = B2DE0DD42DA8D26E00BC28BD /* Adah.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B2DE0DE32DA8D26F00BC28BD /* AdahTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B2DE0DFB2DA8D26F00BC28BD /* Build configuration list for PBXNativeTarget "AdahTests" */;
+			buildPhases = (
+				B2DE0DE02DA8D26F00BC28BD /* Sources */,
+				B2DE0DE12DA8D26F00BC28BD /* Frameworks */,
+				B2DE0DE22DA8D26F00BC28BD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B2DE0DE62DA8D26F00BC28BD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B2DE0DE72DA8D26F00BC28BD /* AdahTests */,
+			);
+			name = AdahTests;
+			packageProductDependencies = (
+			);
+			productName = AdahTests;
+			productReference = B2DE0DE42DA8D26F00BC28BD /* AdahTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B2DE0DED2DA8D26F00BC28BD /* AdahUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B2DE0DFE2DA8D26F00BC28BD /* Build configuration list for PBXNativeTarget "AdahUITests" */;
+			buildPhases = (
+				B2DE0DEA2DA8D26F00BC28BD /* Sources */,
+				B2DE0DEB2DA8D26F00BC28BD /* Frameworks */,
+				B2DE0DEC2DA8D26F00BC28BD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B2DE0DF02DA8D26F00BC28BD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B2DE0DF12DA8D26F00BC28BD /* AdahUITests */,
+			);
+			name = AdahUITests;
+			packageProductDependencies = (
+			);
+			productName = AdahUITests;
+			productReference = B2DE0DEE2DA8D26F00BC28BD /* AdahUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B2DE0DCC2DA8D26E00BC28BD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					B2DE0DD32DA8D26E00BC28BD = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					B2DE0DE32DA8D26F00BC28BD = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = B2DE0DD32DA8D26E00BC28BD;
+					};
+					B2DE0DED2DA8D26F00BC28BD = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = B2DE0DD32DA8D26E00BC28BD;
+					};
+				};
+			};
+			buildConfigurationList = B2DE0DCF2DA8D26E00BC28BD /* Build configuration list for PBXProject "Adah" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B2DE0DCB2DA8D26E00BC28BD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B2DE0DD52DA8D26E00BC28BD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B2DE0DD32DA8D26E00BC28BD /* Adah */,
+				B2DE0DE32DA8D26F00BC28BD /* AdahTests */,
+				B2DE0DED2DA8D26F00BC28BD /* AdahUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B2DE0DD22DA8D26E00BC28BD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2DE0DE22DA8D26F00BC28BD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2DE0DEC2DA8D26F00BC28BD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B2DE0DD02DA8D26E00BC28BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2DE0DE02DA8D26F00BC28BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2DE0DEA2DA8D26F00BC28BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B2DE0DE62DA8D26F00BC28BD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B2DE0DD32DA8D26E00BC28BD /* Adah */;
+			targetProxy = B2DE0DE52DA8D26F00BC28BD /* PBXContainerItemProxy */;
+		};
+		B2DE0DF02DA8D26F00BC28BD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B2DE0DD32DA8D26E00BC28BD /* Adah */;
+			targetProxy = B2DE0DEF2DA8D26F00BC28BD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B2DE0DF62DA8D26F00BC28BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B2DE0DF72DA8D26F00BC28BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B2DE0DF92DA8D26F00BC28BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Adah/Preview Content\"";
+				DEVELOPMENT_TEAM = 64HD8QF6M7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Test.Adah;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B2DE0DFA2DA8D26F00BC28BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Adah/Preview Content\"";
+				DEVELOPMENT_TEAM = 64HD8QF6M7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Test.Adah;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B2DE0DFC2DA8D26F00BC28BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64HD8QF6M7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Test.AdahTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Adah.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Adah";
+			};
+			name = Debug;
+		};
+		B2DE0DFD2DA8D26F00BC28BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64HD8QF6M7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Test.AdahTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Adah.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Adah";
+			};
+			name = Release;
+		};
+		B2DE0DFF2DA8D26F00BC28BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64HD8QF6M7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Test.AdahUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Adah;
+			};
+			name = Debug;
+		};
+		B2DE0E002DA8D26F00BC28BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 64HD8QF6M7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Test.AdahUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Adah;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B2DE0DCF2DA8D26E00BC28BD /* Build configuration list for PBXProject "Adah" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B2DE0DF62DA8D26F00BC28BD /* Debug */,
+				B2DE0DF72DA8D26F00BC28BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B2DE0DF82DA8D26F00BC28BD /* Build configuration list for PBXNativeTarget "Adah" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B2DE0DF92DA8D26F00BC28BD /* Debug */,
+				B2DE0DFA2DA8D26F00BC28BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B2DE0DFB2DA8D26F00BC28BD /* Build configuration list for PBXNativeTarget "AdahTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B2DE0DFC2DA8D26F00BC28BD /* Debug */,
+				B2DE0DFD2DA8D26F00BC28BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B2DE0DFE2DA8D26F00BC28BD /* Build configuration list for PBXNativeTarget "AdahUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B2DE0DFF2DA8D26F00BC28BD /* Debug */,
+				B2DE0E002DA8D26F00BC28BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B2DE0DCC2DA8D26E00BC28BD /* Project object */;
+}
