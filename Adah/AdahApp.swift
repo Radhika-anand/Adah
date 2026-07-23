@@ -9,9 +9,22 @@ import SwiftUI
 
 @main
 struct AdahApp: App {
+    
+    @StateObject private var appRootManager = AppRootManager()
+    
     var body: some Scene {
+        
         WindowGroup {
-            ContentView()
+            Group {
+                switch appRootManager.currentRoot {
+                case .splash:
+                    LoginView()
+             
+                case .home:
+                    BottomTab()
+                }
+            }
+            .environmentObject(appRootManager)
         }
     }
 }

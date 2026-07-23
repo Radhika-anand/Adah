@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B2DE0E412DB263CC00BC28BD /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = B2DE0E402DB263CC00BC28BD /* Supabase */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		B2DE0DE52DA8D26F00BC28BD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B2DE0E412DB263CC00BC28BD /* Supabase in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 				B2DE0DD62DA8D26E00BC28BD /* Adah */,
 				B2DE0DE72DA8D26F00BC28BD /* AdahTests */,
 				B2DE0DF12DA8D26F00BC28BD /* AdahUITests */,
+				B2DE0E3F2DB263CC00BC28BD /* Frameworks */,
 				B2DE0DD52DA8D26E00BC28BD /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +96,13 @@
 				B2DE0DEE2DA8D26F00BC28BD /* AdahUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		B2DE0E3F2DB263CC00BC28BD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,6 +125,7 @@
 			);
 			name = Adah;
 			packageProductDependencies = (
+				B2DE0E402DB263CC00BC28BD /* Supabase */,
 			);
 			productName = Adah;
 			productReference = B2DE0DD42DA8D26E00BC28BD /* Adah.app */;
@@ -195,6 +209,9 @@
 			);
 			mainGroup = B2DE0DCB2DA8D26E00BC28BD;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B2DE0E3E2DB2611000BC28BD /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = B2DE0DD52DA8D26E00BC28BD /* Products */;
 			projectDirPath = "";
@@ -409,7 +426,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = Test.Adah;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.test;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -438,7 +455,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = Test.Adah;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.test;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -558,6 +575,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B2DE0E3E2DB2611000BC28BD /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B2DE0E402DB263CC00BC28BD /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B2DE0E3E2DB2611000BC28BD /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = B2DE0DCC2DA8D26E00BC28BD /* Project object */;
 }
